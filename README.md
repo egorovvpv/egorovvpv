@@ -30,7 +30,7 @@ Here are some ideas to get you started:
   <img src="https://komarev.com/ghpvc/?username=PavelVEgorov&style=flat-square&color=blue" alt=""/>
   <h1>
     <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px"/>
-    Hi, I’m Pavel and I`m a Frontend Daveloper.
+    Hi, I’m Pavel and I`m a Frontend Developer.
     <img src="https://media.giphy.com/media/dWesBcTLavkZuG35MI/giphy.gif" />
   </h1>
 </div>
